@@ -4,7 +4,7 @@ Release Log
 
 soql-builder-ui@0.0.28
 * [Dehru and JG telemetry - Send GDPR clean data to telemetry when errors/unsupported syntax present](https://github.com/forcedotcom/soql-tooling/pull/110)
-* [Disabled 'Running...' button while query running](Disabled 'Running...' button while query running)
+* [Disabled 'Running...' button while query running](https://github.com/forcedotcom/soql-tooling/pull/106)
 
 
 soql-language-server@0.3.1
