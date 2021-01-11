@@ -1,0 +1,15 @@
+Welcome to the soql-tooling wiki!
+
+Release Log
+
+soql-builder-ui@0.0.28
+* [Dehru and JG telemetry - Send GDPR clean data to telemetry when errors/unsupported syntax present](https://github.com/forcedotcom/soql-tooling/pull/110)
+* [Disabled 'Running...' button while query running](Disabled 'Running...' button while query running)
+
+
+soql-language-server@0.3.1
+* [Add basic code-completion for ORDER BY and other improvements](https://github.com/forcedotcom/soql-tooling/pull/107)
+* [SOQL code completion for SELECT fields](https://github.com/forcedotcom/soql-tooling/pull/99)
+
+soql-model@0.1.20
+[Dehru and JG telemetry - Send GDPR clean data to telemetry when errors/unsupported syntax present](https://github.com/forcedotcom/soql-tooling/pull/110)
