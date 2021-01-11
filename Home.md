@@ -2,7 +2,7 @@ Welcome to the soql-tooling wiki!
 
 # Release Log
 
-### 01-11-2021
+### January 11, 2021
 
 **soql-builder-ui@0.0.28**
 
