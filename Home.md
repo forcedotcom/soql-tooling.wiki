@@ -2,6 +2,12 @@ Welcome to the soql-tooling wiki!
 
 # Release Log
 
+### January 22, 2021
+
+**soql-builder-ui@0.0.29**
+
+* Update preview UI model ( https://github.com/forcedotcom/soql-tooling/issues/120 )
+
 ### January 11, 2021
 
 **soql-builder-ui@0.0.28**
