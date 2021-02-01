@@ -2,6 +2,11 @@ Welcome to the soql-tooling wiki!
 
 # Release Log
 
+### February 1st, 2021
+
+**soql-builder-ui@0.0.30**
+* Custom select component for better UX finding Objects and Fields.
+
 ### January 22, 2021
 
 **soql-builder-ui@0.0.29**
