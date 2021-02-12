@@ -2,6 +2,20 @@ Welcome to the soql-tooling wiki!
 
 # Release Log
 
+### February 12th, 2021
+
+**soql-builder-ui@0.0.32**
+* Support for COUNT()
+* SVG Dropdown Chevron for the custom-select component
+* Updated UX for Error Syntax / Unsupported Syntax
+
+**soql-model@0.1.22**
+* Support for COUNT()
+
+### February 4th, 2021
+**soql-builder-ui@0.0.31
+* WHERE support
+
 ### February 1st, 2021
 
 **soql-builder-ui@0.0.30**
